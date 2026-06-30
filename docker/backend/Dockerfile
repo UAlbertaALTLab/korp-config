@@ -1,4 +1,4 @@
-FROM python:3.10-bookworm
+FROM python:3.10-trixie
 LABEL maintainer="Felipe Bañados Schwerter <banadoss@ualberta.ca>"
 
 ARG KORP_UID_GID=60005
