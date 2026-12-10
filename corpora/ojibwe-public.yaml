@@ -1,7 +1,6 @@
-id: ojibwe
-title: "Ojibwe Non-public Corpus"
+id: ojibwe-public
+title: "Ojibwe Public Corpus"
 description: "Corpus data from UBC's ELF-Lab"
-limited_access: true
 reading_mode: false
 mode:
   - name: default
