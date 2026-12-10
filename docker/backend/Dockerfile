@@ -1,4 +1,4 @@
-FROM python:3.10-trixie
+FROM python:3.10-bookworm
 LABEL maintainer="Felipe Bañados Schwerter <banadoss@ualberta.ca>"
 
 ARG KORP_UID_GID=60005
@@ -13,6 +13,8 @@ WORKDIR /app
 # Install corpus workbench
 RUN set -eux; \
 	apt-get update
+RUN apt-get -y upgrade
+RUN apt-get -y install libpcre3-dev
 ADD https://sourceforge.net/projects/cwb/files/cwb/cwb-3.5/source/cwb-3.5.0-src.tar.gz/download cwb_3.5.0-src.tar.gz 
 RUN tar -xvzf cwb_3.5.0-src.tar.gz
 WORKDIR /app/cwb-3.5.0-src

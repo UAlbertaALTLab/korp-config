@@ -1,4 +1,4 @@
-FROM node:22-bookworm AS builder
+FROM node:22-trixie AS builder
 LABEL maintainer="Felipe Bañados Schwerter <banadoss@ualberta.ca>"
 
 ARG KORP_UID_GID=60005
@@ -22,7 +22,8 @@ RUN tar -xvzf korp_frontend.tgz \
 WORKDIR /app
 ADD https://api.github.com/repos/UAlbertaALTLab/korp-config/git/refs/heads/main version.json
 RUN git clone -b main https://github.com/UAlbertaALTLab/korp-config.git
-
+# Mostly to replace the one from the repo with local stuff.  There must be a better way to do this.
+COPY config.yml korp-config/config.yml
 WORKDIR /app/korp-frontend
 # Tell the frontend about the config folder
 COPY run_config.json run_config.json
