@@ -32,7 +32,8 @@ WORKDIR /app/korp-backend
 RUN pip install -r requirements.txt
 
 # Install gunicorn
-RUN pip install gunicorn
+RUN yes | pip uninstall gevent
+RUN pip install gunicorn "gevent>=24.10"
 
 COPY config.py instance/config.py
 COPY auth.py plugins/json_auth.py
