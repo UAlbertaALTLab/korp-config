@@ -1,6 +1,6 @@
 id: ojibwe
-title: "Ojibwe Example Corpus"
-description: "Corpus example from UBC"
+title: "Ojibwe Non-public Corpus"
+description: "Corpus data from UBC's ELF-Lab"
 limited_access: true
 reading_mode: false
 mode:
@@ -23,9 +23,18 @@ pos_attributes:
 
 struct_attributes:
   - text_title: title
-  - text_source: source
-  - text_authors: author
+  - text_title_en: title
+  - text_speaker_name1: author
+  - text_speaker_name2: author
+  - text_speaker_affiliation: author
+  - text_speaker_birthdate: author
+  - text_transcriber: author
+  - text_transcriber_en: author
   - text_editors: editor
+  - text_editors_en: editor
+  - text_year: editor
+  - text_fst_version: title
+  - text_date_generated: title
   - sentence_num: sentence_id
   - paragraph_num: paragraph_id
   - paragraph_page_ojb: page_ojb
