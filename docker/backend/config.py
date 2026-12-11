@@ -69,6 +69,6 @@ PLUGINS = [ "plugins.json_auth"]
 PLUGINS_CONFIG = {
     "plugins.json_auth": {
         "JSON_DATA_PATH":"/auth/users.json",
-        "PROTECTED_FILE":"/auth/restricted_corpora.txt"
+        #"PROTECTED_FILE":"/auth/restricted_corpora.txt"
     }
 }
