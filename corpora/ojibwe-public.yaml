@@ -22,26 +22,26 @@ pos_attributes:
 
 struct_attributes:
   - text_title: title
-  - text_title_en: title
-  - text_speaker_name1: author
-  - text_speaker_name2: author
-  - text_speaker_affiliation: author
-  - text_speaker_birthdate: author
-  - text_transcriber: author
-  - text_transcriber_en: author
-  - text_editors: editor
-  - text_editors_en: editor
-  - text_year: editor
-  - text_fst_version: title
-  - text_date_generated: title
+  - text_title_en: title_en
+  - text_speaker_name1: speaker
+  - text_speaker_name2: speaker
+  - text_speaker_affiliation: affiliation
+  - text_speaker_birthdate: birthdate
+  - text_transcriber: transcriber
+  - text_transcriber_en: transcriber_en
+  - text_editors: editors
+  - text_editors_en: editors_en
+  - text_year: year
+  - text_fst_version: fst_version
+  - text_date_generated: date_generated
   - sentence_num: sentence_id
   - paragraph_num: paragraph_id
   - paragraph_page_ojb: page_ojb
   - paragraph_page_eng: page_eng
   - paragraph_text_eng: ptranslation
   - chapter_num: chapter_num
-  - chapter_ojb_title: title
-  - chapter_eng_title: title
+  - chapter_ojb_title: chapter_title
+  - chapter_eng_title: chapter_title_en
   - section_num: section_num
-  - section_ojb_title: title
-  - section_eng_title: title
+  - section_ojb_title: section_title
+  - section_eng_title: section_title
