@@ -44,4 +44,4 @@ struct_attributes:
   - chapter_eng_title: chapter_title_en
   - section_num: section_num
   - section_ojb_title: section_title
-  - section_eng_title: section_title
+  - section_eng_title: section_title_en
