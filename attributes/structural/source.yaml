@@ -1,5 +1,5 @@
 label:
-  eng: source
+  eng: Source
 opts:
   contains: _=
   is: '='

@@ -1,7 +1,6 @@
 extended_template: <input ng-model='input' escaper>
 label:
-  eng: baseform
-  swe: grundform
+  eng: Baseform
 opts:
   is: contains
   is_not: not contains

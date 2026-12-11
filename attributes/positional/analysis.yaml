@@ -1,6 +1,6 @@
 extended_template: <input ng-model='input' escaper>
 label:
-  eng: analysis
+  eng: Analysis
 opts:
   contains: _=
   is: '='

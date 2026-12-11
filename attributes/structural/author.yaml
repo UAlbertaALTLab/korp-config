@@ -1,6 +1,5 @@
 label:
-  eng: author
-  swe: författare
+  eng: Author
 extended_component: structServiceAutocomplete
 opts:
   is: '='

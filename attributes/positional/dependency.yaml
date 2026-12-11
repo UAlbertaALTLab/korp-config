@@ -1,4 +1,4 @@
-label: dependency
+label: Dependency
 opts:
   contains: _=
   ends_with: '&='

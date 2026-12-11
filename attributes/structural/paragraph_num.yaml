@@ -1,0 +1,5 @@
+label:
+  eng: Paragraph Nº
+opts:
+  is: '='
+  is_not: '!='

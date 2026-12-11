@@ -35,8 +35,8 @@ struct_attributes:
   - text_year: year
   - text_fst_version: fst_version
   - text_date_generated: date_generated
-  - sentence_num: sentence_id
-  - paragraph_num: paragraph_id
+  - sentence_num: sentence_num
+  - paragraph_num: paragraph_num
   - paragraph_page_ojb: page_ojb
   - paragraph_page_eng: page_eng
   - paragraph_text_eng: ptranslation

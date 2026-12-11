@@ -1,5 +1,5 @@
 label:
-  eng: title (english)
+  eng: Title (english)
 opts:
   contains: _=
   is: '='

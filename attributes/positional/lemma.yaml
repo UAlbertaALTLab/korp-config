@@ -1,6 +1,6 @@
 extended_template: <input ng-model='input' escaper>
 label:
-  eng: lemma
+  eng: Lemma
 opts:
   is: '='
   is_not: '!='

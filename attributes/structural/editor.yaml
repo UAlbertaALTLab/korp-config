@@ -1,5 +1,5 @@
 label:
-  eng: editor
+  eng: Editor
 extended_component: structServiceAutocomplete
 opts:
   is: '='

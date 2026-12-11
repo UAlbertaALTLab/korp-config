@@ -1,5 +1,5 @@
 label:
-  eng: transcriber
+  eng: Transcriber
 opts:
   contains: _=
   is: '='
