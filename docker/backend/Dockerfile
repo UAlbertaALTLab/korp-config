@@ -39,6 +39,7 @@ WORKDIR /app/korp-backend
 
 COPY requirements.txt requirements.txt
 RUN pip install -r requirements.txt
+RUN pip install packaging
 
 COPY config.py instance/config.py
 COPY auth.py plugins/json_auth.py
