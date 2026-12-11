@@ -1,4 +1,4 @@
-FROM python:3.10-bookworm
+FROM python:3.12-bookworm
 LABEL maintainer="Felipe Bañados Schwerter <banadoss@ualberta.ca>"
 
 ARG KORP_UID_GID=60005
@@ -23,17 +23,22 @@ RUN install-scripts/install-linux
 WORKDIR /app
 
 # Download backend version code
-ADD https://github.com/spraakbanken/korp-backend/archive/9c6e289c6ba0be38ff1f223cc4711b21e414ff2a.tar.gz korp_backend.tgz
+ADD https://github.com/spraakbanken/korp-backend/archive/d69bfe159ad96fde13784149af0d956841249dfc.tar.gz korp_backend.tgz
 RUN tar -xvzf korp_backend.tgz \
-&& mv korp-backend-9c6e289c6ba0be38ff1f223cc4711b21e414ff2a korp-backend
+&& mv korp-backend-d69bfe159ad96fde13784149af0d956841249dfc korp-backend
 
 WORKDIR /app/korp-backend
-# Install dependencies
-RUN pip install -r requirements.txt
+# Install dependencies, now it includes gunicorn
+# Note that the version of gevent required in the maintenance branch is too old for gunicorn
+# But the server stops handling requests for any recent gevent starting on 25.8.1.
+# So we got the requirements.txt file regenerated using pipenv to the last one that works, 25.5.1.
+# This is a problem for later someone, but it seems it will manifest in alternative ways later, 
+# but migration away from Flask at spraakbanken/korp-backend might resolve this problem in
+# unexpected ways in the future.  Expect to require debugging in the future. This is documentation
+# for maintainers of this deployment.
 
-# Install gunicorn
-RUN yes | pip uninstall gevent
-RUN pip install gunicorn "gevent>=24.10"
+COPY requirements.txt requirements.txt
+RUN pip install -r requirements.txt
 
 COPY config.py instance/config.py
 COPY auth.py plugins/json_auth.py

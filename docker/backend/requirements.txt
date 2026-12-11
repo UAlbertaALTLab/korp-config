@@ -1,0 +1,20 @@
+-i https://pypi.org/simple
+click==8.5.1; python_version >= '3.10'
+flask==2.2.5; python_version >= '3.7'
+flask-cors==3.0.10
+flask-mysqldb==0.2.0
+gevent==25.5.1; python_version >= '3.9'
+greenlet==3.5.6; python_version >= '3.10'
+gunicorn==27.0.1; python_version >= '3.10'
+itsdangerous==2.2.0; python_version >= '3.8'
+jinja2==3.1.6; python_version >= '3.7'
+markupsafe==3.0.4; python_version >= '3.9'
+mysqlclient==2.3.2
+psutil==5.9.8; python_version >= '2.7' and python_version != '3.0' and python_version != '3.1' and python_version != '3.2' and python_version != '3.3' and python_version != '3.4' and python_version != '3.5'
+pymemcache==4.0.0; python_version >= '3.7'
+python-dateutil==2.8.2; python_version >= '2.7' and python_version != '3.0' and python_version != '3.1' and python_version != '3.2'
+pyyaml==6.0.4; python_version >= '3.10'
+six==1.17.0; python_version >= '2.7' and python_version != '3.0' and python_version != '3.1' and python_version != '3.2'
+werkzeug==3.1.9; python_version >= '3.9'
+zope.event==6.2; python_version >= '3.10'
+zope.interface==8.7; python_version >= '3.11'

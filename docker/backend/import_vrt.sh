@@ -22,7 +22,7 @@ if [ "$NAME" = "uhlenbeck" ]; then
    VRT_FORMAT_STRUCTURE="-P word -P wordtranslation -P _tail -P notes -S sentence:0+id+original+translation+original_syll -S text:0+_id+source+title -S corpus:2+title -U \"\""
 fi
 
-if [ $NAME == ojibwe* ]; then
+if [ "$NAME" = "ojibwe-public" ] || [ "$NAME" = "ojibwe-private" ]; then
    VRT_FORMAT_STRUCTURE="-P word -P lemma/ -P analysis/ -S sentence:0+num -S paragraph:0+num+page_ojb+page_eng+text_eng -S chapter:0+num+ojb_title+eng_title -S section:0+num+ojb_title+eng_title -S text:0+id+title+title_en+speaker_name1+speaker_name2+speaker_affiliation+speaker_birthdate+speaker_gender+transcriber+transcriber_en+editors+editors_en+year+fst_version+date_generated -S corpus:0+title+editor+lang -U \"\""
 fi
 
