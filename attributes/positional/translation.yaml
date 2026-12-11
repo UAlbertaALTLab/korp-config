@@ -1,5 +1,5 @@
 label:
-  eng: Sentence translation
+  eng: Sentence Translation
 opts:
   is: '='
   is_not: '!='
