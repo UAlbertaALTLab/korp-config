@@ -1,4 +1,4 @@
-FROM python:3.12-bookworm
+FROM python:3.12-trixie
 LABEL maintainer="Felipe Bañados Schwerter <banadoss@ualberta.ca>"
 
 ARG KORP_UID_GID=60005
@@ -14,11 +14,20 @@ WORKDIR /app
 RUN set -eux; \
 	apt-get update
 RUN apt-get -y upgrade
-RUN apt-get -y install libpcre3-dev
-ADD https://sourceforge.net/projects/cwb/files/cwb/cwb-3.5/source/cwb-3.5.0-src.tar.gz/download cwb_3.5.0-src.tar.gz 
-RUN tar -xvzf cwb_3.5.0-src.tar.gz
-WORKDIR /app/cwb-3.5.0-src
-RUN install-scripts/install-linux
+#RUN apt-get -y install libpcre3-dev
+#ADD https://sourceforge.net/projects/cwb/files/cwb/cwb-3.5/source/cwb-3.5.0-src.tar.gz/download cwb_3.5.0-src.tar.gz 
+#RUN tar -xvzf cwb_3.5.0-src.tar.gz
+#WORKDIR /app/cwb-3.5.0-src
+#RUN install-scripts/install-linux
+ADD https://www.deb-multimedia.org/pool/main/p/pcre3-dmo/libpcre3-dev_8.39-dmo2_amd64.deb libpcre3-dev_8.39-dmo2_amd64.deb
+ADD https://www.deb-multimedia.org/pool/main/p/pcre3-dmo/libpcre3_8.39-dmo2_amd64.deb libpcre3_8.39-dmo2_amd64.deb
+ADD https://www.deb-multimedia.org/pool/main/p/pcre3-dmo/libpcre16-3_8.39-dmo2_amd64.deb libpcre16-3_8.39-dmo2_amd64.deb
+ADD https://www.deb-multimedia.org/pool/main/p/pcre3-dmo/libpcre32-3_8.39-dmo2_amd64.deb libpcre32-3_8.39-dmo2_amd64.deb
+ADD https://www.deb-multimedia.org/pool/main/p/pcre3-dmo/libpcrecpp0v5_8.39-dmo2_amd64.deb libpcrecpp0v5_8.39-dmo2_amd64.deb 
+
+ADD https://sourceforge.net/projects/cwb/files/cwb/cwb-3.5/deb/cwb_3.5.0-1_amd64.deb/download cwb_3.5.0-1_amd64.deb
+RUN dpkg -i libpcre3-dev_8.39-dmo2_amd64.deb libpcre3_8.39-dmo2_amd64.deb libpcre16-3_8.39-dmo2_amd64.deb libpcre32-3_8.39-dmo2_amd64.deb libpcrecpp0v5_8.39-dmo2_amd64.deb 
+RUN dpkg -i cwb_3.5.0-1_amd64.deb
 
 WORKDIR /app
 
