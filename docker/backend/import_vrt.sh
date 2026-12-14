@@ -38,6 +38,11 @@ rm -fv $DATA_FOLDER/$NAME/*.corpus
 cwb-compress-rdx -r $REGISTRY_FOLDER -A $NAME
 rm -fv $DATA_FOLDER/$NAME/*.rev
 rm -fv $DATA_FOLDER/$NAME/*.rdx
+
+if [ "$NAME" = "ojibwe-private" ]; then
+   echo "Protected: true" >> "$DATA_FOLDER/$NAME/.info"
+fi
+
 if [ -f $REGISTRY_FOLDER/$NAME ];
 then
    echo "Success! File $REGISTRY_FOLDER/$NAME is created!"
