@@ -64,7 +64,7 @@ class Auth(utils.Authorizer):
     def check_authorization(self, corpora: List[str]) -> Tuple[bool, List[str], Optional[str]]:
         """Take a list of corpora, and check if the user has access to them."""
 
-        protected = protection_cwb.get_all_protected_corpora(use_cache)
+        protected = protection_cwb.get_all_protected_corpora()
         c = [c for c in corpora if c.upper() in protected]
         if c:
             auth = utils.generator_to_dict(authenticate({}))
